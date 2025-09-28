@@ -1,0 +1,20 @@
+# Aller à la racine du projet
+cd /chemin/vers/ShipmentApp_GitHub_Ready
+
+# Initialiser git
+git init
+
+# Ajouter tous les fichiers
+git add .
+
+# Faire un commit initial
+git commit -m "Initial commit ShipmentApp"
+
+# Nommer la branche principale
+git branch -M main
+
+# Ajouter l'URL de ton dépôt GitHub
+git remote add origin https://github.com/TonNom/ShipmentApp.git
+
+# Pousser le projet sur GitHub
+git push -u origin main
